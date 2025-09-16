@@ -1,0 +1,16 @@
+# Node/Tailwind
+node_modules/
+dist/*.map
+*.log
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Laravel (kalau nanti digabung)
+vendor/
+.env
+storage/*.key
+/public/storage
+/public/hot
